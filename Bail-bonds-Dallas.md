@@ -1,0 +1,1 @@
+If you or a loved one have become acquaintances with the wrong side of the law, getting a bail bond should be your first priority. While you may have several options, if you have been arrested in the Dallas, your best option for a quick, easy bail bond is Bail Bonds Dallas. http://southernbailbonds.com/
